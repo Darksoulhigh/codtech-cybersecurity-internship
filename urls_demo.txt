@@ -1,0 +1,3 @@
+https://example.com/?q=test
+https://httpbin.org/get?name=1'
+https://httpbin.org/anything
